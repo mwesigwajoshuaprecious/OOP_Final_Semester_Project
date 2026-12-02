@@ -1,10 +1,9 @@
 # OOP_Final_Semester_Project
 
-Household Rubbish Collection System
+Household Waste Collection System
 -----------------------------------
-The classes below follow the UML class diagram. Each class has its attributes
-and methods, and the objects are linked to each other so the relationships
-in the diagram can be seen in code.
+There has been formation of classes in the UML, this is shown by the pieces of Code above . Each class has its attributes
+and methods, and the objects are linked to each other. 
 
 Assumptions
 -----------
