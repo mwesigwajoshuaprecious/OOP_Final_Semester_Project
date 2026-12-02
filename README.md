@@ -23,21 +23,27 @@ INHERITANCE ("is a"):
     Collector and Driver inherit from Staff. They share staff_id, name and
     role_name, and each gives its own perform_duty().
 
-ASSOCIATION ("uses / knows about"): two classes are linked but each one
-    can exist as an object on its own.
+### ASSOCIATION ("uses / knows about"): 
+Two classes are linked but each one can exist as an object on its own.
+
+   ```
     Zone       1 --- 0..* Household   (a zone has many households)
     Household  1 --- 0..* Invoice     (a household receives many invoices)
     Invoice    1 --- 0..* Payment     (an invoice can be paid in many payments)
     Zone       1 --- 0..* Schedule    (a zone has many schedules)
     Staff      1 --- 0..* Schedule    (a staff member has many schedules)
     Household  1 --- 0..* Pickup      (a household requests many pickups)
-
-AGGREGATION ("has a", whole and parts):
+```
+### AGGREGATION ("has a", whole and parts):
     Schedule 1 <>--- 0..* Pickup. A schedule keeps a list of the pickups
     it includes, but a Pickup is its own object and can exist before it is
     given a schedule.
 
-MULTIPLICITY:
-    "1" means exactly one; "0..*" means zero or many. For example, each
-    Household belongs to exactly 1 Zone, while a Zone can have 0..* Households.
-"""
+### MULTIPLICITY:
+```
+"1" means exactly one;
+"0..*" means zero or many.
+
+For example, each Household belongs to exactly
+ 1 Zone, while a Zone can have 0..* Households.
+```
